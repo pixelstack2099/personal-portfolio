@@ -3,11 +3,11 @@
 A responsive, multi-page **personal portfolio website** built with:
 
 - **HTML5** (semantic layout landmarks)
-- **CSS3** (custom animations, grid background, glassmorphism, print styles)
+- **CSS3** (custom animations, design tokens, print styles)
 - **JavaScript (ES6+)**
 - **React.js** (Vite)
 - **React Router** (`react-router-dom` multi-page + dynamic case study routes)
-- **Tailwind CSS** (v4 with `@tailwindcss/vite` + dark/light mode)
+- **Tailwind CSS** (v4 with `@tailwindcss/vite` + soft light/dark mode)
 - **Lucide React** (crisp UI & navigation icons)
 
 ---
@@ -16,19 +16,19 @@ A responsive, multi-page **personal portfolio website** built with:
 
 | Route | Page | Highlights |
 | :--- | :--- | :--- |
-| `/` | **Home** | Hero section, code card, core pillars, featured projects, CTA |
+| `/` | **Home** | Hero intro, profile snapshot card, core pillars, featured projects, CTA |
 | `/about` | **About** | Bio, profile card, internship timeline, education, print-resume view |
 | `/projects` | **Projects** | Category filter pills, live search, featured project cards |
-| `/projects/:slug` | **Project Detail** | Dynamic case study (challenge, solution, highlights, tech stack, prev/next) |
+| `/projects/:slug` | **Project Detail** | Dynamic case study (challenge, approach, highlights, tech stack, prev/next) |
 | `/skills` | **Skills** | Grouped skill cards with visual progress bars & engineering habits |
 | `/contact` | **Contact** | One-click copy email, social links, validated contact form |
 | `*` | **404** | Custom not-found route |
 
 ---
 
-## Easy Customization (1 File!)
+## Easy Customization (1 File)
 
-Update **`src/data/portfolioData.js`** to change everything across the entire website in one place:
+Update **`src/data/portfolioData.js`** to change everything across the website in one place:
 
 - `PROFILE` — name, handle, role, location, availability badge, email, GitHub/LinkedIn links, bio
 - `PROJECTS` — add, edit, or swap project cards and live demo/GitHub URLs
@@ -39,16 +39,18 @@ Update **`src/data/portfolioData.js`** to change everything across the entire we
 
 ## Run Locally
 
-```cmd
-cd "C:\VISA\MERN Projects (INTERNSHIP)\personal-portfolio"
+```bash
+git clone https://github.com/your-username/personal-portfolio.git
+cd personal-portfolio
+npm install
 npm run dev
 ```
 
-Open **`http://localhost:5174`** in your browser *(uses port `5174` so it won't clash with `personal-expense-tracker` on `5173`)*.
+Open **`http://localhost:5174`** in your browser *(uses default port `5174` configured in `vite.config.js`)*.
 
 ### Production Build
 
-```cmd
+```bash
 npm run build
 ```
 
